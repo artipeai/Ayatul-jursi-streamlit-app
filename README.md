@@ -1,2 +1,2 @@
-# Ayatul-jursi-streamlit-app
+# Ayatul-kursi-streamlit-app
 streamlit software
